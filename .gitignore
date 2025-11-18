@@ -5,3 +5,4 @@
 **/*.diff
 **/.*.swp
 Cargo.lock
+process-repo.log
